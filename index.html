@@ -1,1 +1,331 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SliceDrive CDN | Content Delivery Network</title>
+<meta name="description" content="SliceDrive CDN - Fast, reliable content delivery infrastructure for web assets and digital content.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#080d19">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #080d19;
+    color: #f5f7ff;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+header {
+    border-bottom: 1px solid #202b40;
+    padding: 22px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #6b8cff;
+}
+
+nav a {
+    color: #aab5cb;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.hero {
+    text-align: center;
+    padding: 110px 15px 95px;
+}
+
+.tag {
+    display: inline-block;
+    border: 1px solid #31456f;
+    background: #111e38;
+    color: #8caeff;
+    padding: 7px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.12;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg,#6b8cff,#a78bfa);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    color: #9aa8c0;
+    font-size: 17px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.domain {
+    margin: 35px auto 0;
+    padding: 15px 22px;
+    display: inline-block;
+    background: #111a2b;
+    border: 1px solid #263957;
+    border-radius: 9px;
+    color: #b5c9ff;
+    font-size: 14px;
+    word-break: break-word;
+}
+
+.section {
+    padding: 65px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.section-desc {
+    text-align: center;
+    color: #8998b1;
+    margin-bottom: 40px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.card {
+    background: #101a2c;
+    border: 1px solid #263650;
+    border-radius: 13px;
+    padding: 30px;
+    transition: .25s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #6387ff;
+}
+
+.card .icon {
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #91a0b8;
+}
+
+.info {
+    background: #101a2c;
+    border: 1px solid #263650;
+    border-radius: 15px;
+    padding: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.info h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.info p {
+    color: #91a0b8;
+    font-size: 14px;
+}
+
+.info a {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #557bff;
+    color: white;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+footer {
+    border-top: 1px solid #202b40;
+    padding: 30px 0;
+    margin-top: 60px;
+    text-align: center;
+    color: #77869e;
+    font-size: 13px;
+}
+
+@media(max-width:750px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 75px 10px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <div class="logo">SliceDrive<span> CDN</span></div>
+            <a href="#about">About CDN</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+<section class="hero">
+    <div class="tag">CONTENT DELIVERY NETWORK</div>
+
+    <h1>
+        Deliver Content<br>
+        <span>Faster & Smarter.</span>
+    </h1>
+
+    <p>
+        Welcome to SliceDrive CDN, a dedicated content delivery
+        endpoint for serving web resources, digital assets and
+        static content.
+    </p>
+
+    <div class="domain">
+        cdn2.slicedrive.it.com
+    </div>
+</section>
+
+<section class="section" id="about">
+    <div class="container">
+
+        <h2 class="section-title">Our CDN Infrastructure</h2>
+
+        <p class="section-desc">
+            A dedicated endpoint designed for digital content delivery.
+        </p>
+
+        <div class="grid">
+
+            <div class="card">
+                <div class="icon">⚡</div>
+                <h3>Fast Delivery</h3>
+                <p>
+                    Designed to serve static resources and web content
+                    efficiently.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🌐</div>
+                <h3>Global Accessibility</h3>
+                <p>
+                    Access publicly available resources through a
+                    dedicated domain.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🔒</div>
+                <h3>Secure Connection</h3>
+                <p>
+                    Supports secure HTTPS access when correctly
+                    configured with SSL.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <div class="info">
+            <div>
+                <h2>SliceDrive CDN</h2>
+                <p>
+                    Content delivery endpoint:
+                    cdn2.slicedrive.it.com
+                </p>
+            </div>
+
+            <a href="https://cdn2.slicedrive.it.com/">
+                Visit CDN Endpoint
+            </a>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <div class="container">
+        <p>© <span id="year"></span> SliceDrive CDN. All rights reserved.</p>
+        <p>Content Delivery Infrastructure</p>
+    </div>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
